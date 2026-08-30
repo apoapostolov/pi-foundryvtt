@@ -1,0 +1,47 @@
+{
+  "name": "pi-foundryvtt",
+  "version": "0.1.0",
+  "description": "Pi extension for Foundry VTT: Windows Chrome CDP, world load, eval, live-sync, session pack.",
+  "type": "module",
+  "license": "MIT",
+  "author": "Apostol Apostolov",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/apoapostolov/pi-foundryvtt.git"
+  },
+  "homepage": "https://github.com/apoapostolov/pi-foundryvtt#readme",
+  "bugs": {
+    "url": "https://github.com/apoapostolov/pi-foundryvtt/issues"
+  },
+  "keywords": [
+    "pi-package",
+    "pi-extension",
+    "pi-coding-agent",
+    "foundry-vtt",
+    "cdp"
+  ],
+  "engines": {
+    "node": ">=20.6.0"
+  },
+  "files": [
+    "index.ts",
+    "src",
+    "scripts",
+    "win",
+    "README.md",
+    "LICENSE",
+    "CHANGELOG.md"
+  ],
+  "pi": {
+    "extensions": [
+      "./index.ts"
+    ]
+  },
+  "peerDependencies": {
+    "@earendil-works/pi-coding-agent": ">=0.80.7",
+    "@earendil-works/pi-tui": ">=0.80.7",
+    "typebox": "*"
+  },
+  "main": "index.ts",
+  "exports": "./index.ts"
+}
